@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MADVENTURE TV</string>
+    <string name="splash_title">MADVENTURE</string>
+    <string name="splash_subtitle">Rediscover the world</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Пароль</string>
+    <string name="sign_in">Войти</string>
+    <string name="movies_title">Фильмы</string>
+    <string name="search_hint">Поиск по названию фильма</string>
+    <string name="details">Подробнее</string>
+    <string name="back">← Назад</string>
+    <string name="error">Ошибка</string>
+    <string name="fill_fields">Заполните все поля</string>
+    <string name="ok">OK</string>
+    <string name="poster">Постер фильма</string>
+    <string name="loading">Загрузка фильмов…</string>
+    <string name="nothing_found">Фильмы не найдены</string>
+    <string name="load_error">Не удалось загрузить фильмы.\nПроверьте интернет и API-ключ OMDb.</string>
+    <string name="details_error">Не удалось загрузить подробную информацию.</string>
+</resources>

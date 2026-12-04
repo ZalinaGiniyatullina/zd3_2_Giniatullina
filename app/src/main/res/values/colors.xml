@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aquamarine">#00E5C0</color>
+    <color name="aquamarine_dark">#00BFA0</color>
+    <color name="hint">#8A8A8A</color>
+    <color name="gray">#333333</color>
+    <color name="gray_light">#4A4A4A</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="dark">#1B1B1B</color>
+    <color name="card">#2A2A2A</color>
+    <color name="login_bg">#E61E1E1E</color>
+    <color name="transparent">#00000000</color>
+</resources>
